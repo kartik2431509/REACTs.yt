@@ -1,0 +1,44 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+  color: antiquewhite ;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+body{
+  background-color: black;
+}
+
+h3{
+  font-size: 20px;
+  font: bold;
+}
+
+h1{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  font-family: 100px;
+  white-space: nowrap;
+  text-decoration: underline;
+}
+
+.nav{
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  align-items: center;
+  background-color: rgb(98, 98, 209);
+}
+
+.nav div{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
